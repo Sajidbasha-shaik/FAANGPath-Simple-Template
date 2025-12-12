@@ -1,0 +1,160 @@
+\documentclass{resume} % Custom resume.cls
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+\name{SAJID BASHA SHAIK}
+
+\address{+1 (240) 960-6730 \\ College Park, MD}
+\address{\href{mailto:tonysajid01@gmail.com}{tonysajid01@gmail.com} \\ 
+\href{https://www.linkedin.com/in/sajidbashashaik}{linkedin.com/in/sajidbashashaik}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%   SUMMARY
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{SUMMARY}
+Telecommunications and Software Engineer with hands-on experience in LTE/5G RAN testing, EPC/5GC procedures, mobility analysis, and end-to-end signaling using Wireshark, EAST, and srsRAN. Skilled in SDR-based experimentation, troubleshooting complex network behavior, and validating cellular protocols. Proficient in Python, Java, Terraform, and AWS with a track record of delivering reliable, scalable, and efficient engineering solutions.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{EDUCATION}
+
+{\bf Master of Science in Telecommunications}, University of Maryland, College Park \hfill Jan 2023 -- Dec 2024 \\
+Relevant Coursework: Telecommunication Networks, Digital Communication Systems, Cellular Communications, WLAN, Networks and Protocols.
+
+{\bf B.Tech in Computer Science and Engineering}, Lakireddy Bali Reddy College of Engineering \hfill May 2022 \\
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   SKILLS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{SKILLS}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+Telecom \& RAN & LTE/4G EPC, 5G Fundamentals, eNodeB, Mobility, TA/RA, X2/S1/IRAT Handover \\
+Core Network & MME, SGW, PGW, HSS, PCRF, IMS, AMF/SMF/UPF, 5GC Architecture \\
+Interfaces & S1-MME, S1-U, X2, S5/S8, S11, S6a, S13, Gx, Rx, SGi \\
+Protocols & NAS, S1AP, GTP-C, GTP-U, DIAMETER, SIP, RTP \\
+Tools & EAST, IXIA, Landslide, Wireshark, NetScout, HPQC, Bugzilla, DevTest \\
+3GPP Standards & 23.401, 24.301, 29.274, 36.xxx, 38.xxx \\
+Programming & Python, C, Java, SQL, Linux, Git \\
+Cloud \& IaC & AWS (IAM, S3, EC2, Lambda, WAF, CloudFront, Route53, ASG), Terraform \\
+Methodologies & Agile/Scrum, Regression Testing, Sanity Testing, Troubleshooting, Log Analysis \\
+\end{tabular}
+
+\end{rSection}
+%----------------------------------------------------------------------------------------
+%   CERTIFICATIONS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{CERTIFICATIONS}
+CTMSE (Terracom) \\
+CCNA (Cisco) \\
+Nokia Bell Labs 5G Certification \\
+Keysight 5G Protocol \& RF Testing Certification \\
+\end{rSection}
+%----------------------------------------------------------------------------------------
+%   EXPERIENCE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{EXPERIENCE}
+
+%----------------- L2 NETWORK ENGINEER -----------------
+\textbf{L2 Network Engineer (Freelance Consultant)} \hfill 2025 -- Present \\
+GlobalXperts — Remote / Hyattsville, MD
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Provide Level-1/Level-2 onsite network support including rack-and-stack, hardware replacement, patching, and physical troubleshooting.
+    \item Assist remote engineers with installation, validation, and testing of Cisco routers, switches, firewalls, wireless APs, and A/V equipment.
+    \item Validate power, connectivity, console access, and device readiness for remote configuration.
+    \item Support datacenter deployments including cabling, device bring-up, and onsite coordination.
+\end{itemize}
+
+%----------------- 4G LTE TEST ENGINEER -----------------
+\textbf{4G LTE Test Engineer (Freelance / Need-Based)} \hfill Feb 2025 -- Present \\
+InHand Networks — Virginia, USA
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Execute MME protocol validation including IMSI/GUTI Attach, Authentication, Security Mode, TAU, Detach, and Paging.
+    \item Validate EPC procedures including PDN connectivity, SGW/PGW selection, and default/dedicated bearer lifecycle.
+    \item Test X2/S1 handovers and IRAT mobility transitions.
+    \item Analyze NAS/S1AP/GTP logs using Wireshark and EAST ensuring 3GPP compliance.
+    \item Conduct regression and sanity testing; file defects and verify patches.
+    \item Support EAST scripting and IOT testing with Radisys eNB, HSS, and SGW.
+\end{itemize}
+
+%----------------- PROGRAMMER ANALYST -----------------
+\textbf{Programmer Analyst (Intern + Full-Time)} \hfill May 2021 -- Nov 2022 \\
+Cognizant Technology Solutions — India
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Developed backend modules using Java, Python, SQL, and REST APIs for enterprise applications.
+    \item Improved system reliability by debugging production issues and optimizing performance.
+    \item Automated workflows and enhanced internal tooling for delivery acceleration.
+    \item Collaborated in Agile teams for sprint planning, requirement refinement, and iterative releases.
+    \item Built reusable components contributing to multiple successful production cycles.
+\end{itemize}
+
+%----------------- AWS CLOUD SECURITY -----------------
+\textbf{AWS Cloud Security Associate (Virtual Internship)} \hfill Jul 2021 -- Sep 2021 \\
+Amazon Web Services — California, USA (Virtual)
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Completed IAM, S3, EC2, Lambda, and monitoring security labs with 90\%+ performance.
+    \item Implemented IAM policies, secured S3 buckets, configured EC2 instances, and automated tasks with Lambda.
+    \item Used CloudTrail and CloudWatch for log auditing and event tracking.
+    \item Configured AWS WAF filters and integrated CloudFront for mitigation against SQL injection and DDoS vectors.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%   PROJECTS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{PROJECTS}
+
+\textbf{4G/5G Protocol Stack Development using srsRAN, USRP B210 \& SIM Programming} \hfill Apr 2023 -- May 2024
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Built a functional LTE network using srsRAN and USRP B210, including SIM provisioning (IMSI, K, OP, SQN).
+    \item Configured EPC/eNodeB parameters such as PLMN, TAC, EARFCN, and RF gains.
+    \item Validated attach, bearer setup, and data sessions using commercial handsets.
+    \item Analyzed NAS/S1AP/RRC/GTP logs in Wireshark; executed throughput tests via iperf3.
+    \item Tuned RF parameters, tracked KPIs, and performed NSA/SA mode experiments.
+\end{itemize}
+
+\textbf{Sectorized Cellular Base Station Simulation \& RAN Planning (Python)} \hfill Jan 2023 -- May 2023
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Built LTE RAN simulation modeling RSRP, RSRQ, SINR, interference, pathloss, and antenna patterns.
+    \item Implemented handover logic using A3/A5 events, hysteresis, and TTT thresholds.
+    \item Generated RF heatmaps, mobility traces, and KPIs such as HOSR, call drops, and SINR distribution.
+\end{itemize}
+
+\textbf{Cloud Infrastructure Automation with Terraform \& AWS} \hfill Aug 2024 -- Dec 2024
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Designed production-grade AWS architecture including VPC, subnets, routing, NAT/IGW, ALB, ASG, EC2, and Route53.
+    \item Implemented IAM least-privilege roles, CloudWatch monitoring, WAF rule sets, and CloudFront edge security.
+    \item Integrated CI/CD using GitHub Actions for Terraform workflow automation.
+\end{itemize}
+
+\textbf{Load Balancing Strategies for Distributed Cloud Systems — Research} \hfill Aug 2024 -- Dec 2024
+\begin{itemize}
+    \itemsep -3pt {}
+    \item Analyzed Round Robin, Least Connections, Weighted, Consistent Hashing, and ML-based load balancing.
+    \item Evaluated latency, throughput, and scalability in microservice-based architectures.
+    \item Reviewed Nginx/Envoy L7 behavior and telecom relevance (UPF scaling, packet steering).
+\end{itemize}
+
+\end{rSection}
+
+\end{document}
